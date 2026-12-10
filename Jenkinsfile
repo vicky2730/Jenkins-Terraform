@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Pull') { 
             steps {
-                git 'https://github.com/nivas-22/Jenkins-Terra.git'
+                git 'https://github.com/vicky2730/Jenkins-Terraform.git'
             }
         }
         stage('terraform init') {
